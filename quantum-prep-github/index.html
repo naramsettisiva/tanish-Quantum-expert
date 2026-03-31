@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Gamer Tanish's Quantum Quest ⚛️🎮</title>
+<link rel="stylesheet" href="styles.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<header>
+  <div style="display:flex;align-items:center;justify-content:center;gap:16px;flex-wrap:wrap">
+    <div style="position:relative">
+      <div style="width:80px;height:80px;border-radius:50%;padding:3px;background:linear-gradient(135deg,var(--accent),var(--accent2),var(--accent3));animation:glow 3s ease-in-out infinite">
+        <img src="tanish.jpg" alt="Gamer Tanish" style="width:100%;height:100%;border-radius:50%;object-fit:cover;border:2px solid var(--bg)">
+      </div>
+      <span style="position:absolute;bottom:-2px;right:-2px;font-size:1.4rem">🎮</span>
+    </div>
+    <div>
+      <h1 style="font-size:1.6rem;background:linear-gradient(90deg,#a78bfa,#60a5fa,#34d399);-webkit-background-clip:text;-webkit-text-fill-color:transparent">
+        Gamer Tanish's Quantum Quest ⚛️🎮
+      </h1>
+      <p style="color:var(--muted);font-size:.85rem">Tanish Venkata Naramsetti</p>
+    </div>
+  </div>
+  <p style="margin-top:12px">9-Month Quest • 4 hrs/week • Unlock Quantum Physics & Computing 🔓</p>
+  <div style="margin-top:12px">
+    <span class="badge badge-blue">⚛️ Physics</span>
+    <span class="badge badge-purple">🧮 Math</span>
+    <span class="badge badge-green">🐍 Python + Qiskit</span>
+    <span class="badge badge-orange">🏆 Certs</span>
+  </div>
+  <div id="countdown" style="margin-top:12px"></div>
+  <div id="pace-tracker" style="margin-top:8px;font-size:.9rem"></div>
+  <div id="xp-bar" style="margin-top:8px"></div>
+  <p style="margin-top:8px;font-size:.85rem;color:var(--muted)">Apr 1 – Dec 23, 2026 • 36 Weeks</p>
+</header>
+<style>@keyframes glow{0%,100%{box-shadow:0 0 10px rgba(139,92,246,.4)}50%{box-shadow:0 0 25px rgba(59,130,246,.6)}}</style>
+<div id="tip-banner" style="padding:12px 20px;background:rgba(139,92,246,.08);border-bottom:1px solid var(--border);color:var(--text);font-size:.9rem;text-align:center;min-height:40px"></div>
+<div id="search-bar" style="padding:10px 16px;background:var(--card);border-bottom:1px solid var(--border);display:flex;align-items:center;gap:8px;position:sticky;top:44px;z-index:99">
+  <input type="text" id="global-search" placeholder="🔍 Search topics, concepts, questions..."
+    oninput="globalSearch(this.value)"
+    style="flex:1;padding:10px 16px;background:var(--bg);border:1px solid var(--border);border-radius:8px;color:var(--text);font-size:.95rem;font-family:inherit">
+  <span id="search-count" style="color:var(--muted);font-size:.85rem;min-width:80px"></span>
+</div>
+<div id="search-results" style="display:none;padding:20px;max-height:60vh;overflow-y:auto"></div>
+<nav id="nav"></nav>
+<div class="container">
+  <div class="tab-content" id="schedule"></div>
+  <div class="tab-content" id="quiz"></div>
+  <div class="tab-content" id="certification"></div>
+  <div class="tab-content" id="resources"></div>
+  <div class="tab-content" id="tracker"></div>
+</div>
+<script src="tips-data.js"></script>
+<script src="countdown.js"></script>
+<script src="data-months12.js"></script>
+<script src="data-months34.js"></script>
+<script src="data-months56.js"></script>
+<script src="data-months789.js"></script>
+<script src="data-quizzes.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
